@@ -1,0 +1,12 @@
+ĐỌC FILE NÀY TRƯỚC - AI NÀO CŨNG ĐỌC ĐƯỢC
+
+Bộ này là 1 ZIP duy nhất, tải lên GitHub 1 lần là đủ, KHÔNG cần tách.
+
+Thứ tự đọc cho AI tiếp theo:
+1. 00-DOC-TRUOC.txt (file này)
+2. HANDOVER.md (bàn giao đầy đủ)
+3. README.md
+4. index.html + app.js + style.css (code chạy)
+5. config/ + docs/
+
+Nguyên tắc: Kiểm soát 90% -> Điều hành duyệt cuối mới gửi ra ngoài. Đơn giá là nguồn duy nhất. Không tạo đơn thiếu SĐT + địa chỉ + xác nhận mua. Không đưa Token / SĐT khách lên GitHub.

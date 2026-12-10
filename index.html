@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VĂN PHÒNG MetaDNAG-TN-01</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>VĂN PHÒNG MetaDNAG-TN-01</h1><p>Nhóm duy nhất: DNAG-TN Gừng viên</p>
+<div class="top"><span id="modeBadge">CHẾ ĐỘ CHẠY THỬ</span><button onclick="toggleMode()">Đổi Chế độ</button><button onclick="exportData()">Xuất dữ liệu</button></div></header>
+<main>
+<section class="layer"><h2>TẦNG 1 - LÕI & DỮ LIỆU</h2>
+<div class="grid"><div class="card"><h3>AI Hub</h3><p>Meta AI • Muse • OpenAI • AI Bán hàng (Công cụ) • AI Tài chính (Công cụ) • AI Thương mại • AI Pháp lý / Tài liệu</p><small>Đổi AI nào cũng được, quy trình duyệt không đổi.</small></div>
+<div class="card"><h3>Kho tri thức RAG</h3><p id="knowledge">Giá, quy trình, cách trả lời khách, mẫu hợp đồng.</p><input id="knowInput" placeholder="Thêm kiến thức mới..."><button onclick="addKnowledge()">Thêm vào Kho</button></div>
+<div class="card"><h3>Đơn giá sản phẩm - Nguồn duy nhất</h3><div id="prices"></div><p><small>Sửa giá ở đây, bài bán hàng và đơn hàng tự lấy giá này.</small></p></div></div></section>
+<section class="layer"><h2>TẦNG 2 - ĐIỀU PHỐI & CHUYÊN MÔN</h2>
+<div class="grid" id="rooms"></div>
+<div class="card"><h3>Tạo việc mới</h3><input id="taskTitle" placeholder="Ví dụ: Viết 1 bài bán Gừng viên chanh muối"><select id="taskRoom"><option>Kinh doanh</option><option>Đơn hàng</option><option>CSKH</option><option>Marketing</option><option>Bán hàng</option><option>Hợp đồng</option><option>Kiểm hàng</option></select><button onclick="addTask()">Giao việc</button><div id="tasks"></div></div></section>
+<section class="layer"><h2>TẦNG 3 - KIỂM DUYỆT</h2><p>Workflow → Kiểm soát 90% → Điều hành phê duyệt cuối → mới gửi ra ngoài</p>
+<div id="approveList"></div></section>
+<section class="layer"><h2>TẦNG 4 - GIAO TIẾP ĐA KÊNH 2 CHIỀU</h2><div class="grid" id="platforms"></div>
+<div class="card"><h3>Phản hồi từ kênh</h3><div id="feedback"></div><input id="fbInput" placeholder="Nhập comment / tin nhắn mới..."><button onclick="addFeedback()">Thêm phản hồi</button></div></section>
+<section class="layer"><h2>ĐƠN HÀNG - Chỉ tạo khi đủ SĐT + Địa chỉ + Xác nhận mua</h2>
+<input id="custName" placeholder="Tên khách"><input id="custPhone" placeholder="SĐT"><input id="custAddr" placeholder="Địa chỉ"><select id="orderProduct"><option>Gừng viên mật ong - 200g</option><option>Gừng viên mật ong - 500g</option><option>Gừng viên mật ong - 1kg</option><option>Gừng viên chanh muối - 200g</option><option>Gừng viên chanh muối - 500g</option><option>Gừng viên chanh muối - 1kg</option></select><label><input type="checkbox" id="confirmBuy"> Khách đã xác nhận mua</label><button onclick="addOrder()">Tạo đơn</button><div id="orders"></div></section>
+<section class="layer"><h2>NHẬT KÝ - Không xóa được</h2><div id="logs"></div></section>
+</main>
+<div class="chat"><b>Trợ lý DNAG-TN AI</b><div id="chatBox"></div><input id="chatInput" placeholder="Gõ lệnh..."><button onclick="sendChat()">Gửi</button></div>
+<script src="app.js"></script></body></html>
